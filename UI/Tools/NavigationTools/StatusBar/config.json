@@ -1,0 +1,79 @@
+[
+  {
+    "name": "circular_brush",
+    "tooltip": "圆形画笔",
+    "icon": "resource/icons/brush/circular_brush.png",
+    "sortOrder": 1,
+    "type": "function",
+    "callback": "brush_type",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "triangular_brush",
+    "tooltip": "三角画笔",
+    "icon": "resource/icons/brush/triangular_brush.png",
+    "sortOrder": 2,
+    "type": "function",
+    "callback": "brush_type",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "rectangular_brush",
+    "tooltip": "矩形画笔",
+    "icon": "resource/icons/brush/rectangular_brush.png",
+    "sortOrder": 3,
+    "type": "function",
+    "callback": "brush_type_rectangle",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "teardrop_brush",
+    "tooltip": "水滴画笔",
+    "icon": "resource/icons/brush/teardrop_brush.png",
+    "sortOrder": 4,
+    "type": "function",
+    "callback": "brush_type",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "crescent_brush",
+    "tooltip": "月牙画笔",
+    "icon": "resource/icons/brush/crescent_brush.png",
+    "sortOrder": 5,
+    "type": "function",
+    "callback": "brush_type",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "grooved_brush",
+    "tooltip": "槽型画笔",
+    "icon": "resource/icons/brush/grooved_brush.png",
+    "sortOrder": 6,
+    "type": "function",
+    "callback": "brush_type",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "array_feature",
+    "tooltip": "阵列",
+    "icon": "resource/icons/brush/array.png",
+    "sortOrder": 7,
+    "type": "function",
+    "callback": "array_operation",
+    "separator": true,
+    "show": true,
+    "enabled": false
+  }
+]

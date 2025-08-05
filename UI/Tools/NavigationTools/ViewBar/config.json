@@ -1,0 +1,90 @@
+[
+  {
+    "name": "open_file",
+    "tooltip": "打开文件",
+    "icon": "resource/icons/statusbar/open.png",
+    "sortOrder": 1,
+    "type": "function",
+    "callback": "open_file",
+    "separator": false,
+    "show": true,
+    "enabled": true
+  },
+  {
+    "name": "open_folder",
+    "tooltip": "打开目录",
+    "icon": "resource/icons/statusbar/open.png",
+    "sortOrder": 2,
+    "type": "function",
+    "callback": "open_folder",
+    "separator": false,
+    "show": true,
+    "enabled": true
+  },
+  {
+    "name": "prev_page",
+    "tooltip": "上一幅",
+    "icon": "resource/icons/statusbar/prev_page.png",
+    "sortOrder": 3,
+    "type": "function",
+    "callback": "open_prev",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "next_page",
+    "tooltip": "下一幅",
+    "icon": "resource/icons/statusbar/next_page.png",
+    "sortOrder": 4,
+    "type": "function",
+    "callback": "open_next",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "save",
+    "tooltip": "保存文件",
+    "icon": "resource/icons/statusbar/save.png",
+    "sortOrder": 5,
+    "type": "function",
+    "callback": "save",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "rollback",
+    "tooltip": "撤销",
+    "icon": "resource/icons/statusbar/rollback.png",
+    "sortOrder": 6,
+    "type": "function",
+    "callback": "rollback",
+    "separator": true,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "delete",
+    "tooltip": "删除当前",
+    "icon": "resource/icons/statusbar/delete.png",
+    "sortOrder": 7,
+    "type": "function",
+    "callback": "delete",
+    "separator": false,
+    "show": true,
+    "enabled": false
+  },
+  {
+    "name": "quit",
+    "tooltip": "退出系统",
+    "icon": "resource/icons/statusbar/quit.png",
+    "sortOrder": 8,
+    "type": "function",
+    "callback": "quit",
+    "separator": false,
+    "show": true,
+    "enabled": true
+  }
+]

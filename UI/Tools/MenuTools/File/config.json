@@ -1,0 +1,127 @@
+{
+  "文件": {
+    "打开": {
+      "name": "open_file",
+      "tooltip": "打开文件",
+      "icon": "resource/icons/icons/Folder_black.svg",
+      "sortOrder": 1,
+      "type": "function",
+      "trigger": "click",
+      "callback": "openFile",
+      "subMenu": null
+    },
+    "视图": {
+      "name": "tools",
+      "tooltip": "视图工具",
+      "icon": "resource/icons/icons/Folder_black.svg",
+      "sortOrder": 2,
+      "type": null,
+      "trigger": "subMenu",
+      "callback": null,
+      "subMenu": {
+        "导航栏工具": {
+          "name": "navigation_bar_tools",
+          "tooltip": "导航栏工具",
+          "icon": "resource/icons/icons/Folder_black.svg",
+          "sortOrder": 1,
+          "type": null,
+          "trigger": "subMenu",
+          "callback": null,
+          "subMenu": {
+            "视图栏": {
+              "name": "view_bar_tools",
+              "tooltip": "视图栏工具",
+              "icon": "resource/icons/icons/Folder_black.svg",
+              "sortOrder": 2,
+              "type": "function",
+              "trigger": true,
+              "callback": "viewBarVisible",
+              "subMenu": null
+            },
+            "状态栏": {
+              "name": "brush_bar_tools",
+              "tooltip": "状态栏工具",
+              "icon": "resource/icons/icons/Folder_black.svg",
+              "sortOrder": 1,
+              "type": "function",
+              "trigger": true,
+              "callback": "statusBarVisible",
+              "subMenu": null
+            }
+          }
+        },
+        "管理工具": {
+          "name": "management_tools",
+          "tooltip": "管理工具",
+          "icon": "resource/icons/icons/Folder_black.svg",
+          "sortOrder": 2,
+          "type": null,
+          "trigger": "subMenu",
+          "callback": null,
+          "subMenu": {
+            "RGB直方图": {
+              "name": "histogram_management_tools",
+              "tooltip": "RGB直方图",
+              "icon": "resource/icons/icons/Folder_black.svg",
+              "sortOrder": 1,
+              "type": "function",
+              "trigger": true,
+              "callback": "histogramManagementVisible",
+              "subMenu": null
+            },
+            "三元相图": {
+              "name": "tricolor_management_tools",
+              "tooltip": "三元相图",
+              "icon": "resource/icons/icons/Folder_black.svg",
+              "sortOrder": 2,
+              "type": "function",
+              "trigger": true,
+              "callback": "tricolorManagementVisible",
+              "subMenu": null
+            },
+            "画笔列表": {
+              "name": "brush_management_tools",
+              "tooltip": "画笔列表",
+              "icon": "resource/icons/icons/Folder_black.svg",
+              "sortOrder": 3,
+              "type": "function",
+              "trigger": true,
+              "callback": "brushManagementVisible",
+              "subMenu": null
+            },
+            "文件列表": {
+              "name": "file_management_tools",
+              "tooltip": "文件列表",
+              "icon": "resource/icons/icons/Folder_black.svg",
+              "sortOrder": 5,
+              "type": "function",
+              "trigger": true,
+              "callback": "fileManagementVisible",
+              "subMenu": null
+            },
+            "标签列表": {
+              "name": "label_management_tools",
+              "tooltip": "标签列表",
+              "icon": "resource/icons/icons/Folder_black.svg",
+              "sortOrder": 4,
+              "type": "function",
+              "trigger": true,
+              "callback": "labelManagementVisible",
+              "subMenu": null
+            }
+          }
+        }
+      }
+    },
+    "退出": {
+      "name": "exit",
+      "tooltip": "退出系统",
+      "icon": "resource/icons/icons/Folder_black.svg",
+      "sortOrder": 3,
+      "type": "class",
+      "trigger": "click",
+      "callback": null,
+      "subMenu": null
+    }
+  }
+}
